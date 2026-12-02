@@ -1,0 +1,12 @@
+﻿stage,removed,remaining
+Raw comments,0,1639
+Bình luận rỗng,2,1637
+Bình luận nhiều dòng,83,1554
+Bình luận dài hơn 60 token,48,1506
+Bình luận trùng sau chuẩn hóa,34,1472
+After four filtering steps,0,1472
+Calibration split,30,1442
+Per-video cap (60/video),508,934
+Selected pool,34,900
+Main labeling set,0,700
+Reserve set,0,200

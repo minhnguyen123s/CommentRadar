@@ -1,0 +1,9 @@
+.env
+*.key
+__pycache__/
+.venv/
+# Dữ liệu thô/ nhãn có thể chứa nội dung bình luận: chỉ commit sau khi đã kiểm tra không có định danh người dùng.
+!data/raw/uit_vsfc/.gitkeep
+
+# Bình luận thô có comment_id (tra ngược được người dùng) -> KHÔNG commit; chỉ commit quota_log.csv
+# Bảng gán nhãn/ bộ nhãn chứa nội dung bình luận: chỉ commit bản đã ẩn danh nếu thầy đồng ý (xem README mục Quyền riêng tư)

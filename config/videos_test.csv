@@ -1,0 +1,5 @@
+video_id,channel_type,note
+# Sao chép file này thành config/videos.csv, xoá dòng '#' này và điền 15-20 video (đa dạng thể loại).
+# video_id là phần sau v= trong link, ví dụ https://www.youtube.com/watch?v=XXXXXXXXXXX
+# channel_type gợi ý: tin_tuc | giai_tri | cong_nghe | giao_duc | khac
+7_qawig5QZk,tin_tuc,Tuan Tien Ti

@@ -1,0 +1,212 @@
+{
+  "config_id": "whitespace-tc-word",
+  "args": {
+    "tokenizer": "whitespace",
+    "teencode": "on",
+    "char_ngrams": false,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "max_features": 30000,
+    "models": [
+      "naive_bayes",
+      "linear_svm",
+      "logreg",
+      "random_forest"
+    ],
+    "dry_run": false,
+    "force": false
+  },
+  "chosen": {
+    "naive_bayes": {
+      "alpha": 0.1
+    },
+    "linear_svm": {
+      "C": 0.1,
+      "cw": "balanced"
+    },
+    "logreg": {
+      "C": 10.0,
+      "cw": null
+    },
+    "random_forest": {
+      "trees": 300,
+      "leaf": 2,
+      "cw": "balanced_subsample"
+    }
+  },
+  "tuning": {
+    "naive_bayes": [
+      {
+        "params": {
+          "alpha": 0.1
+        },
+        "dev_f1_macro": 0.7187640897804499
+      },
+      {
+        "params": {
+          "alpha": 0.3
+        },
+        "dev_f1_macro": 0.648740833118136
+      },
+      {
+        "params": {
+          "alpha": 1.0
+        },
+        "dev_f1_macro": 0.6014851837552687
+      }
+    ],
+    "linear_svm": [
+      {
+        "params": {
+          "C": 0.1,
+          "cw": null
+        },
+        "dev_f1_macro": 0.6675905455108339
+      },
+      {
+        "params": {
+          "C": 0.1,
+          "cw": "balanced"
+        },
+        "dev_f1_macro": 0.79504279626394
+      },
+      {
+        "params": {
+          "C": 0.3,
+          "cw": null
+        },
+        "dev_f1_macro": 0.7314756867014287
+      },
+      {
+        "params": {
+          "C": 0.3,
+          "cw": "balanced"
+        },
+        "dev_f1_macro": 0.789162226200444
+      },
+      {
+        "params": {
+          "C": 1.0,
+          "cw": null
+        },
+        "dev_f1_macro": 0.7783448787363195
+      },
+      {
+        "params": {
+          "C": 1.0,
+          "cw": "balanced"
+        },
+        "dev_f1_macro": 0.7830160937592413
+      },
+      {
+        "params": {
+          "C": 3.0,
+          "cw": null
+        },
+        "dev_f1_macro": 0.7800457616651443
+      },
+      {
+        "params": {
+          "C": 3.0,
+          "cw": "balanced"
+        },
+        "dev_f1_macro": 0.7756386465037312
+      }
+    ],
+    "logreg": [
+      {
+        "params": {
+          "C": 1.0,
+          "cw": null
+        },
+        "dev_f1_macro": 0.7118120182670432
+      },
+      {
+        "params": {
+          "C": 1.0,
+          "cw": "balanced"
+        },
+        "dev_f1_macro": 0.7798441976813694
+      },
+      {
+        "params": {
+          "C": 3.0,
+          "cw": null
+        },
+        "dev_f1_macro": 0.768688434710894
+      },
+      {
+        "params": {
+          "C": 3.0,
+          "cw": "balanced"
+        },
+        "dev_f1_macro": 0.7872873762600466
+      },
+      {
+        "params": {
+          "C": 10.0,
+          "cw": null
+        },
+        "dev_f1_macro": 0.7877124290393533
+      },
+      {
+        "params": {
+          "C": 10.0,
+          "cw": "balanced"
+        },
+        "dev_f1_macro": 0.7755544713940693
+      },
+      {
+        "params": {
+          "C": 30.0,
+          "cw": null
+        },
+        "dev_f1_macro": 0.7784439283735995
+      },
+      {
+        "params": {
+          "C": 30.0,
+          "cw": "balanced"
+        },
+        "dev_f1_macro": 0.7685130650139939
+      }
+    ],
+    "random_forest": [
+      {
+        "params": {
+          "trees": 300,
+          "leaf": 1,
+          "cw": null
+        },
+        "dev_f1_macro": 0.7215730682415112
+      },
+      {
+        "params": {
+          "trees": 300,
+          "leaf": 1,
+          "cw": "balanced_subsample"
+        },
+        "dev_f1_macro": 0.7295259942271466
+      },
+      {
+        "params": {
+          "trees": 300,
+          "leaf": 2,
+          "cw": null
+        },
+        "dev_f1_macro": 0.649401886358408
+      },
+      {
+        "params": {
+          "trees": 300,
+          "leaf": 2,
+          "cw": "balanced_subsample"
+        },
+        "dev_f1_macro": 0.7423549832196769
+      }
+    ]
+  }
+}

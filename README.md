@@ -1,4 +1,4 @@
-Trong thư mục Báo cáo có Rubic gán nhãn và giải trình quy trình lọc dữ liệu
+Trong thư mục Báo cáo có Rubic gán nhãn và giải trình quy trình lọc dữ liệu, Báo cáo Kappa
 # CommentRadar – Phân tích cảm xúc bình luận YouTube tiếng Việt
 
 ## 1. Giới thiệu dự án

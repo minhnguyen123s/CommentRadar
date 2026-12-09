@@ -1,183 +1,156 @@
-Trong thư mục Báo cáo có Rubic gán nhãn và giải trình quy trình lọc dữ liệu, Báo cáo Kappa
-# CommentRadar – Phân tích cảm xúc bình luận YouTube tiếng Việt
+Trong thư mục Báo cáo có Rubic gán nhãn và giải trình quy trình lọc dữ liệu, Báo cáo Kappa, experiments.csv trong result/experiments.csv 
+# BÁO CÁO TIẾN ĐỘ ĐỒ ÁN COMMENTRADAR
 
-## 1. Giới thiệu dự án
+**Tên đề tài:** Xây dựng hệ thống phân tích cảm xúc bình luận YouTube bằng xử lý ngôn ngữ tự nhiên.
 
-**CommentRadar** là ứng dụng phân tích cảm xúc bình luận YouTube bằng tiếng Việt, sử dụng các phương pháp xử lý ngôn ngữ tự nhiên (NLP) và học máy để phân loại bình luận thành ba nhãn:
+## 1. Mục tiêu đồ án
 
-- `positive`: Tích cực
-- `negative`: Tiêu cực
-- `neutral`: Trung tính
+Đồ án hướng đến xây dựng một hệ thống có khả năng thu thập và phân tích cảm xúc của bình luận trên YouTube bằng các phương pháp xử lý ngôn ngữ tự nhiên và học máy.
 
-Mục tiêu của dự án là xây dựng hệ thống có khả năng thu thập, xử lý, phân loại và trực quan hóa cảm xúc của người xem thông qua bình luận trên YouTube.
+Hệ thống phân loại bình luận thành ba nhãn:
+- **Positive (pos):** Tích cực.
+- **Negative (neg):** Tiêu cực.
+- **Neutral (neu):** Trung tính.
 
-Dự án sử dụng bộ dữ liệu UIT-VSFC làm dữ liệu huấn luyện và đánh giá ban đầu, đồng thời xây dựng bộ dữ liệu bình luận YouTube có gán nhãn thủ công để đánh giá khả năng áp dụng mô hình trên dữ liệu thực tế.
+Kết quả phân tích được sử dụng để thống kê tỷ lệ cảm xúc và hỗ trợ người dùng đánh giá phản hồi của khán giả đối với nội dung trên YouTube.
 
-## 2. Những công việc đã thực hiện
+## 2. Các công việc đã thực hiện
 
 ### 2.1. Thu thập và xử lý dữ liệu YouTube
 
-- Xây dựng quy trình thu thập bình luận từ video YouTube.
-- Thu thập dữ liệu từ 16 video, ban đầu có 1.639 bình luận.
-- Xây dựng các bước lọc dữ liệu:
-  - Loại bỏ bình luận rỗng.
-  - Loại bỏ bình luận nhiều dòng theo tiêu chí đã xác định.
-  - Loại bỏ bình luận quá dài.
-  - Chuẩn hóa và loại bỏ bình luận trùng lặp.
-  - Giới hạn số lượng bình luận lấy từ mỗi video.
-- Thiết lập seed để bảo đảm khả năng tái lập quá trình lấy mẫu.
+Đã xây dựng các chương trình Python để thu thập bình luận từ YouTube và lưu dữ liệu phục vụ quá trình nghiên cứu.
 
-### 2.2. Xây dựng bộ dữ liệu gán nhãn thủ công
+Kết quả thu thập ban đầu:
+- Thu thập được **1.639 bình luận** từ 16 video.
+- Thực hiện các bước làm sạch dữ liệu: loại bỏ bình luận rỗng, bình luận nhiều dòng, bình luận quá dài và các bình luận trùng lặp sau chuẩn hóa.
+- Tiếp tục giới hạn số lượng bình luận theo từng video và lấy mẫu phục vụ giai đoạn gán nhãn.
+- Tạo tập dữ liệu gồm 900 bình luận ứng viên, trong đó 700 bình luận được đưa vào tập gán nhãn chính và 200 bình luận dự phòng.
 
-Quy trình gán nhãn được thiết kế nhằm hạn chế sự chủ quan và tăng độ tin cậy của dữ liệu:
+Các chương trình xử lý dữ liệu đã được tổ chức thành những script riêng để thuận tiện cho việc chạy lại và kiểm tra kết quả.
 
-- Tạo pool gồm 900 bình luận.
-- Chia thành 700 bình luận chính và 200 bình luận dự phòng.
-- Hai người gán nhãn độc lập trên tập 700 bình luận chính.
-- Sử dụng rubric gán nhãn phiên bản 1.1 với ba nhãn chính: `pos`, `neg`, `neu`; đồng thời có nhãn `unclear` cho trường hợp không đủ cơ sở phân loại.
-- Các trường hợp bất đồng được tổng hợp để phục vụ bước phân xử.
+### 2.2. Xây dựng quy trình gán nhãn dữ liệu
 
-Các tài liệu và dữ liệu đã đưa lên GitHub:
+Đã xây dựng hướng dẫn gán nhãn cảm xúc cho bình luận YouTube với ba nhãn chính: tích cực, tiêu cực và trung tính. Bổ sung nhãn `unclear` để đánh dấu những trường hợp khó xác định.
 
-- [Rubric gán nhãn CommentRadar v1.1](Báo%20cáo%20File%20Docx/Rubric_gan_nhan_CommentRadar_v1.1%20bản%20cuối.docx)
-- [Giải trình quy trình lọc dữ liệu bình luận YouTube](Báo%20cáo%20File%20Docx/Giải%20trình%20quy%20trình%20lọc%20dữ%20liệu%20bình%20luận%20YouTube.docx)
-- [Danh sách các trường hợp bất đồng cần phân xử](data/labeling/disagreements_for_adjudicator.csv)
+Quy trình thực hiện:
+- Xây dựng bộ quy tắc gán nhãn và các trường hợp cần lưu ý.
+- Thực hiện gán nhãn độc lập bởi hai người trên cùng tập dữ liệu.
+- Sử dụng 30 bình luận hiệu chỉnh để thống nhất cách hiểu quy tắc gán nhãn.
+- Tổng hợp kết quả gán nhãn và tính toán mức độ đồng thuận giữa hai người.
 
-### 2.3. Đánh giá độ tin cậy của người gán nhãn
+Kết quả đánh giá độ đồng thuận:
+- Số bình luận trong tập gán nhãn chính: 700.
+- Tỷ lệ đồng thuận thô: 75,1%.
+- Cohen's Kappa với ba nhãn cảm xúc: **0,629**.
+- Khoảng tin cậy bootstrap 95% của Kappa ba nhãn: **[0,579; 0,678]**.
+- Cohen's Kappa khi tính cả nhãn `unclear`: **0,595**.
 
-Đã xây dựng script `scripts/05_compute_kappa.py` để tính toán Cohen's Kappa và tổng hợp các trường hợp bất đồng.
+Kết quả Kappa ba nhãn đạt ngưỡng 0,6 theo tiêu chí đang sử dụng trong đồ án. Các trường hợp bất đồng được tổng hợp để phục vụ bước phân xử và xây dựng tập dữ liệu chuẩn. Đã phân xử xong
 
-Kết quả báo cáo hiện tại:
+Sau khi loại các trường hợp không đủ điều kiện sử dụng, tập YouTube Gold hiện có **687 bình luận**, gồm:
+- Tích cực: 197 bình luận.
+- Tiêu cực: 247 bình luận.
+- Trung tính: 243 bình luận.
 
-| Chỉ số | Kết quả |
-|---|---:|
-| Raw agreement | 75,1% |
-| Cohen's Kappa (3 lớp) | 0,629 |
-| Cohen's Kappa (4 lớp) | 0,610 |
-| Khoảng tin cậy bootstrap 95% cho Kappa 3 lớp | [0,579; 0,677] |
+### 2.3. Chuẩn bị dữ liệu UIT-VSFC
 
-Các kết quả này được sử dụng để đánh giá mức độ nhất quán giữa hai người gán nhãn trước khi hoàn thiện bộ dữ liệu Gold.
+Sử dụng bộ dữ liệu UIT-VSFC làm dữ liệu tham chiếu để huấn luyện, lựa chọn cấu hình và đánh giá các mô hình.
 
-### 2.4. Hoàn thiện bộ dữ liệu YouTube Gold
+Dữ liệu được chia thành các tập train, dev và test theo cấu trúc của bộ dữ liệu:
+- Train: sử dụng để huấn luyện các mô hình học máy.
+- Dev: sử dụng để lựa chọn cấu hình mô hình.
+- Test: sử dụng để đánh giá kết quả trên dữ liệu kiểm thử.
 
-Đã hoàn thiện file:
+Tập YouTube Gold được giữ riêng để đánh giá khả năng chuyển miền từ dữ liệu UIT-VSFC sang bình luận YouTube.
 
-[`data/processed/youtube_gold.csv`](data/processed/youtube_gold.csv)
+### 2.4. Xây dựng các mô hình phân loại cảm xúc
 
-Thông tin bộ dữ liệu:
+Đã triển khai và đánh giá các nhóm phương pháp sau:
 
-- 687 bình luận hợp lệ.
-- 13 trường hợp `unclear` được loại khỏi tập Gold dùng cho đánh giá mô hình.
-- Ba nhãn cuối cùng: `pos`, `neg`, `neu`.
-- Phân bố nhãn:
-  - Negative: 247
-  - Neutral: 243
-  - Positive: 197
+**a. Baseline đơn giản**
+- Dummy Most Frequent: dự đoán nhãn xuất hiện nhiều nhất.
+- Dummy Stratified: dự đoán theo phân phối nhãn của dữ liệu huấn luyện.
 
-Bộ dữ liệu này được sử dụng để đánh giá khả năng tổng quát hóa của các mô hình trên bình luận YouTube thực tế.
+**b. Baseline từ điển cảm xúc**
+- Xây dựng từ điển cảm xúc tiếng Việt gồm 297 từ/cụm từ.
+- Trong đó có 140 mục tích cực và 157 mục tiêu cực.
+- Sử dụng từ điển để dự đoán cảm xúc bình luận và làm mốc so sánh với các mô hình học máy.
 
-## 3. Các mô hình và phương pháp đang triển khai
+**c. Các mô hình học máy TF-IDF**
+Đã triển khai bốn mô hình:
+- Naive Bayes (NB).
+- Support Vector Machine (SVM).
+- Logistic Regression.
+- Random Forest (RF).
 
-| STT | Phương pháp | Trạng thái |
-|---|---|---|
-| 1 | Dummy Classifier | Chưa hoàn thiện |
-| 2 | TF-IDF + Naive Bayes | Đã triển khai và đánh giá |
-| 3 | TF-IDF + Linear SVM | Đã triển khai và đánh giá |
-| 4 | TF-IDF + Logistic Regression | Đã triển khai và đánh giá |
-| 5 | TF-IDF + Random Forest | Đã triển khai và đánh giá |
-| 6 | Sentiment Lexicon | Đã triển khai và chạy đánh giá |
-| 7 | ViSoBERT | Đang xử lý vấn đề tương thích thư viện |
+Các mô hình sử dụng đặc trưng TF-IDF và quy trình tiền xử lý tiếng Việt. Cấu hình được lựa chọn dựa trên kết quả đánh giá ở tập UIT-VSFC dev.
 
-Các mô hình TF-IDF được lựa chọn tham số dựa trên tập validation (dev), sau đó đánh giá trên tập test UIT-VSFC và tập YouTube Gold.
+**d. Mô hình ViSoBERT**
 
-Đối với phương pháp Sentiment Lexicon, đã xây dựng từ điển cảm xúc tiếng Việt và triển khai quy tắc xử lý phủ định, từ tăng cường cảm xúc, từ nối tương phản và emoji.
+Đã triển khai mô hình có sẵn `5CD-AI/Vietnamese-Sentiment-visobert` để đánh giá khả năng phân loại cảm xúc.
 
-Kết quả chạy Sentiment Lexicon hiện tại:
+Mô hình được sử dụng trực tiếp, không huấn luyện bổ sung trên dữ liệu của đồ án. Cần lưu ý rằng ViSoBERT đã được fine-tune trên UIT-VSFC từ trước, vì vậy kết quả trên UIT-VSFC không phải là kết quả zero-shot độc lập.
 
-| Tập dữ liệu | Accuracy | F1-macro |
+Trên tập YouTube Gold, mô hình được đánh giá mà không fine-tune thêm bằng nhãn YouTube Gold.
+
+### 2.5. Đánh giá và tổng hợp kết quả
+
+Đã xây dựng chương trình tự động tổng hợp kết quả thực nghiệm từ file `experiments.csv` và xuất các bảng so sánh vào `tables.md`.
+
+Các chỉ số đánh giá chính:
+- Accuracy.
+- Macro F1-score.
+- Precision, Recall và F1-score theo từng lớp cảm xúc.
+- Mức độ suy giảm hiệu năng khi chuyển từ UIT-VSFC sang YouTube Gold.
+
+Kết quả nổi bật:
+
+| Mô hình | F1-macro UIT-VSFC Test | F1-macro YouTube Gold |
 |---|---:|---:|
-| UIT-VSFC Dev | 0,498 | 0,410 |
-| UIT-VSFC Test | 0,496 | 0,414 |
-| YouTube Gold | 0,518 | 0,490 |
+| Dummy Most Frequent | 0,223 | 0,149 |
+| Dummy Stratified | 0,343 | 0,270 |
+| Lexicon | 0,414 | 0,490 |
+| ViSoBERT | **0,833** | 0,481 |
+| Naive Bayes | 0,655 | 0,297 |
+| SVM | 0,731 | 0,312 |
+| Logistic Regression | 0,738 | 0,382 |
+| Random Forest | 0,712 | 0,398 |
 
-**Lưu ý về ViSoBERT:** Mô hình được lựa chọn là `5CD-AI/Vietnamese-Sentiment-visobert`. Theo thông tin model, mô hình đã được fine-tune trên UIT-VSFC. Vì vậy, kết quả trên UIT-VSFC sẽ được xem là đánh giá mô hình đã huấn luyện sẵn, không phải zero-shot trên UIT-VSFC. Việc chạy thử nghiệm hiện đang gặp vấn đề tương thích giữa phiên bản Python và thư viện tokenizer.
+Nhận xét sơ bộ:
+- ViSoBERT đạt kết quả tốt nhất trên UIT-VSFC Test với Macro F1-score 0,833.
+- Khi chuyển sang YouTube Gold, hiệu năng của các mô hình có sự suy giảm.
+- ViSoBERT đạt Macro F1-score 0,481 trên YouTube Gold, thấp hơn đáng kể so với kết quả trên UIT-VSFC.
+- Baseline từ điển đạt Macro F1-score 0,490 trên YouTube Gold, nhỉnh hơn ViSoBERT trong lần đánh giá này.
+- Kết quả cho thấy sự khác biệt về miền dữ liệu có ảnh hưởng đáng kể đến hiệu năng phân loại cảm xúc.
 
-## 4. Cấu trúc dự án
+Ngoài ra, đã tổng hợp kết quả theo từng lớp cảm xúc và ma trận nhầm lẫn của ViSoBERT để phân tích sâu hơn các trường hợp mô hình dự đoán sai.
 
-```text
-CommentRadar/
-│
-├── appStreamlit.py
-│
-├── scripts/
-│   ├── 02_collect_youtube_comments.py
-│   ├── 03_filter_and_sample.py
-│   ├── 04_make_label_sheets.py
-│   ├── 05_compute_kappa.py
-│   ├── 06_train_eval_models.py
-│   ├── 07_baseline_lexicon.py
-│   ├── 08_baseline_visobert.py
-│   └── 09_make_tables.py
-│
-├── data/
-│   ├── raw/
-│   │   ├── uit_vsfc/
-│   │   └── youtube/
-│   ├── labeling/
-│   │   └── disagreements_for_adjudicator.csv
-│   └── processed/
-│       └── youtube_gold.csv
-│
-├── resources/
-│   └── lexicon_builtin_vi.csv
-│
-├── results/
-│
-├── Báo cáo File Docx/
-│   ├── Giải trình quy trình lọc dữ liệu bình luận YouTube.docx
-│   └── Rubric_gan_nhan_CommentRadar_v1.1 bản cuối.docx
-│
-└── README.md
-```
+### 2.6. Xây dựng cấu trúc và quản lý mã nguồn
 
-*Lưu ý: Cấu trúc trên mô tả các thành phần chính của dự án; một số file kết quả và tài nguyên vẫn đang được hoàn thiện hoặc bổ sung lên repository.*
+Đã tổ chức mã nguồn dự án thành các thư mục và script riêng cho từng công đoạn:
+- Thu thập bình luận YouTube.
+- Làm sạch và lấy mẫu dữ liệu.
+- Tạo biểu mẫu gán nhãn.
+- Tính toán Cohen's Kappa.
+- Hoàn thiện tập dữ liệu Gold.
+- Chạy các baseline và mô hình học máy.
+- Chạy đánh giá ViSoBERT.
+- Tổng hợp bảng kết quả thực nghiệm.
 
-## 5. Ứng dụng Streamlit
+Dự án đã được khởi tạo Git và đưa mã nguồn lên GitHub để quản lý phiên bản và phục vụ quá trình kiểm tra, phát triển tiếp theo.
 
-Dự án có giao diện thử nghiệm xây dựng bằng Streamlit, với các chức năng chính:
+## 3. Công việc đang tiếp tục thực hiện
 
-- Nhập thông tin kênh hoặc video YouTube.
-- Thu thập hoặc nạp danh sách bình luận.
-- Phân loại cảm xúc bình luận.
-- Trực quan hóa tỷ lệ cảm xúc.
-- Hiển thị bảng bình luận và kết quả dự đoán.
+Các công việc tiếp theo tập trung vào:
+2. Rà soát lại quy trình thực nghiệm, bảo đảm các kết quả trong `experiments.csv` và `tables.md` có thể tái lập.
+3. Hoàn thiện phần phân tích kết quả, đặc biệt là nguyên nhân suy giảm hiệu năng khi chuyển từ UIT-VSFC sang YouTube Gold.
+4. Hoàn thiện ứng dụng Streamlit: nhập kênh YouTube, lấy hoặc tải bình luận, dự đoán cảm xúc và hiển thị biểu đồ thống kê cùng bảng kết quả.
+5. Kiểm thử ứng dụng, hoàn thiện README và tài liệu hướng dẫn sử dụng.
 
-Khởi chạy ứng dụng:
+## 4. Kết luận tiến độ
 
-```bash
-streamlit run appStreamlit.py
-```
+Đến thời điểm hiện tại, đồ án đã hoàn thành các phần việc quan trọng gồm thu thập và xử lý dữ liệu YouTube, xây dựng quy trình gán nhãn, đánh giá độ đồng thuận giữa người gán nhãn, chuẩn bị dữ liệu UIT-VSFC, triển khai các baseline và mô hình phân loại cảm xúc, đồng thời tổng hợp kết quả thực nghiệm.
 
-## 6. Công việc đang tiếp tục hoàn thiện
+Kết quả bước đầu cho thấy các mô hình đạt hiệu năng khác nhau giữa hai miền dữ liệu UIT-VSFC và YouTube Gold. Đây là cơ sở để tiếp tục phân tích khả năng tổng quát hóa của mô hình và hoàn thiện hệ thống CommentRadar.
 
-Các công việc tiếp theo:
-
-1. Hoàn thiện Dummy Classifier để có baseline tham chiếu.
-2. Khắc phục vấn đề môi trường và chạy thử nghiệm ViSoBERT.
-3. Tổng hợp kết quả các mô hình trên UIT-VSFC và YouTube Gold.
-4. Tạo bảng so sánh F1-macro, F1 theo từng lớp và confusion matrix.
-5. Phân tích mức độ suy giảm hiệu năng khi chuyển từ UIT-VSFC sang dữ liệu YouTube.
-6. Hoàn thiện và kiểm tra lại ứng dụng Streamlit.
-7. Hoàn thiện báo cáo thực nghiệm.
-
-## 7. Khả năng tái lập
-
-Các script xử lý dữ liệu, tính Cohen's Kappa và huấn luyện/đánh giá mô hình được lưu trong thư mục `scripts/`.
-
-Các tham số lấy mẫu và seed được thiết lập nhằm hỗ trợ tái lập quy trình. Dữ liệu Gold và tài liệu rubric được cung cấp trong repository để giảng viên có thể kiểm tra quy trình xây dựng dữ liệu.
-
-Các kết quả thực nghiệm và tài nguyên cần thiết sẽ tiếp tục được cập nhật trong quá trình hoàn thiện dự án.
-
----
-
-**Trạng thái:** Dự án đang trong giai đoạn hoàn thiện thực nghiệm và ứng dụng MVP.
+**Trạng thái chung:** Đã hoàn thành phần lớn công việc thu thập dữ liệu, gán nhãn và thực nghiệm mô hình; đang tiếp tục hoàn thiện dữ liệu chuẩn, phân tích kết quả và ứng dụng Streamlit.

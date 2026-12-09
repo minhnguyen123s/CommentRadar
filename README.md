@@ -1,4 +1,4 @@
-Trong thư mục Báo cáo có Rubic gán nhãn và giải trình quy trình lọc dữ liệu, Báo cáo Kappa, experiments.csv trong result/experiments.csv 
+Trong thư mục Báo cáo có Rubic gán nhãn và giải trình quy trình lọc dữ liệu, Báo cáo Kappa, experiments.csv, tables.md trong result/
 # BÁO CÁO TIẾN ĐỘ ĐỒ ÁN COMMENTRADAR
 
 **Tên đề tài:** Xây dựng hệ thống phân tích cảm xúc bình luận YouTube bằng xử lý ngôn ngữ tự nhiên.

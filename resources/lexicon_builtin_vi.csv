@@ -1,1 +1,298 @@
-
+word,polarity
+hay,pos
+tuyệt,pos
+tuyệt vời,pos
+tuyệt hảo,pos
+xuất sắc,pos
+tốt,pos
+rất tốt,pos
+đỉnh,pos
+đỉnh cao,pos
+đẹp,pos
+xinh,pos
+dễ thương,pos
+đáng yêu,pos
+thích,pos
+yêu,pos
+mê,pos
+ưng,pos
+ưng ý,pos
+hài lòng,pos
+thú vị,pos
+hấp dẫn,pos
+cuốn,pos
+cuốn hút,pos
+ý nghĩa,pos
+bổ ích,pos
+hữu ích,pos
+chất lượng,pos
+chuyên nghiệp,pos
+tâm huyết,pos
+chân thực,pos
+chân thành,pos
+tử tế,pos
+tận tâm,pos
+nhiệt tình,pos
+vui,pos
+vui vẻ,pos
+hạnh phúc,pos
+cảm ơn,pos
+cám ơn,pos
+biết ơn,pos
+tự hào,pos
+ủng hộ,pos
+đồng ý,pos
+đúng,pos
+chuẩn,pos
+chuẩn xác,pos
+chính xác,pos
+hợp lý,pos
+sáng suốt,pos
+thông minh,pos
+tài năng,pos
+giỏi,pos
+xịn,pos
+xịn sò,pos
+mượt,pos
+mượt mà,pos
+ngon,pos
+tiện,pos
+tiện lợi,pos
+dễ hiểu,pos
+dễ dàng,pos
+rõ ràng,pos
+sâu sắc,pos
+hài hước,pos
+vui nhộn,pos
+thành công,pos
+tiến bộ,pos
+cố lên,pos
+hoàn hảo,pos
+ấn tượng,pos
+tích cực,pos
+tốt bụng,pos
+đáng xem,pos
+đáng tin,pos
+đáng tin cậy,pos
+đáng khen,pos
+ngưỡng mộ,pos
+nể,pos
+phục,pos
+bái phục,pos
+khâm phục,pos
+thần tượng,pos
+cảm động,pos
+đã quá,pos
+good,pos
+nice,pos
+perfect,pos
+great,pos
+like,pos
+love,pos
+hay quá,pos
+bổ ngộ,pos
+sáng tạo,pos
+độc đáo,pos
+chất,pos
+tâm lý,pos
+công bằng,pos
+văn minh,pos
+lịch sự,pos
+gương mẫu,pos
+đáng quý,pos
+đáng trân trọng,pos
+trân trọng,pos
+tuyệt cú mèo,pos
+mãn nhãn,pos
+đã mắt,pos
+đỉnh của chóp,pos
+hết ý,pos
+chuẩn không cần chỉnh,pos
+tôn trọng,pos
+may mắn,pos
+an toàn,pos
+khỏe,pos
+tươi,pos
+ngọt,pos
+mát,pos
+sạch,pos
+gọn,pos
+xuất chúng,pos
+nhất,pos
+hơn hẳn,pos
+vượt trội,pos
+bình tĩnh,pos
+tỉnh táo,pos
+dũng cảm,pos
+can đảm,pos
+nhân văn,pos
+tình cảm,pos
+ấm áp,pos
+ấm lòng,pos
+cảm kích,pos
+cảm phục,pos
+nhiệt huyết,pos
+hoan nghênh,pos
+chúc mừng,pos
+chúc,pos
+xứng đáng,pos
+đáng đồng tiền,pos
+đáng tiền,pos
+mừng,pos
+dở,neg
+tệ,neg
+rất tệ,neg
+tồi,neg
+kém,neg
+dốt,neg
+ngu,neg
+ngu ngốc,neg
+ngốc,neg
+điên,neg
+khùng,neg
+rác,neg
+rác rưởi,neg
+nhảm,neg
+nhảm nhí,neg
+vớ vẩn,neg
+vô bổ,neg
+vô nghĩa,neg
+vô lý,neg
+phi lý,neg
+sai,neg
+sai lầm,neg
+sai sự thật,neg
+giả,neg
+giả dối,neg
+giả tạo,neg
+lừa đảo,neg
+lừa,neg
+gian,neg
+gian dối,neg
+gian lận,neg
+tham,neg
+tham lam,neg
+xấu,neg
+xấu xa,neg
+ác,neg
+độc ác,neg
+tàn nhẫn,neg
+bẩn,neg
+dơ,neg
+ghét,neg
+ghê,neg
+ghê tởm,neg
+kinh khủng,neg
+kinh tởm,neg
+thất vọng,neg
+chán,neg
+chán ngắt,neg
+nhàm,neg
+nhàm chán,neg
+buồn,neg
+tức,neg
+tức giận,neg
+giận,neg
+bực,neg
+bực mình,neg
+khó chịu,neg
+phiền,neg
+phiền phức,neg
+mệt mỏi,neg
+tiếc,neg
+đáng tiếc,neg
+đáng buồn,neg
+đáng ghét,neg
+đáng xấu hổ,neg
+xấu hổ,neg
+nhục,neg
+nhục nhã,neg
+tởm,neg
+khinh,neg
+khinh bỉ,neg
+chửi,neg
+mắng,neg
+chỉ trích,neg
+phê phán,neg
+phản đối,neg
+phản cảm,neg
+lố,neg
+lố bịch,neg
+câu view,neg
+câu like,neg
+tào lao,neg
+tầm bậy,neg
+dỏm,neg
+lởm,neg
+ảo tưởng,neg
+bịp,neg
+bịp bợm,neg
+dối trá,neg
+đểu,neg
+đểu cáng,neg
+khốn nạn,neg
+khốn,neg
+hãm,neg
+chán đời,neg
+tệ hại,neg
+thảm hại,neg
+thảm họa,neg
+hỏng,neg
+thiếu,neg
+đáng trách,neg
+đáng sợ,neg
+sợ,neg
+lo lắng,neg
+nguy hiểm,neg
+tồi tệ,neg
+bực bội,neg
+bất công,neg
+bất lương,neg
+bất tín,neg
+vô trách nhiệm,neg
+vô học,neg
+vô ơn,neg
+vô cảm,neg
+thiếu trách nhiệm,neg
+thiếu văn hóa,neg
+thiếu tôn trọng,neg
+mất dạy,neg
+mất nết,neg
+láo,neg
+láo toét,neg
+hỗn,neg
+hỗn láo,neg
+nói dối,neg
+bôi nhọ,neg
+vu khống,neg
+xúc phạm,neg
+lạm dụng,neg
+trục lợi,neg
+trốn thuế,neg
+tội,neg
+tội lỗi,neg
+tội phạm,neg
+phạm pháp,neg
+vi phạm,neg
+thảm,neg
+đáng thương,neg
+khổ,neg
+khổ sở,neg
+cay,neg
+cay cú,neg
+thua,neg
+thất bại,neg
+chê,neg
+bỏ,neg
+cút,neg
+bẩn thỉu,neg
+kinh dị,neg
+ngán,neg
+nản,neg
+chán nản,neg
+bực tức,neg
+phát điên,neg
+điên rồ,neg
+nhảm l,neg
+đồ rác,neg
+đồ dỏm,neg

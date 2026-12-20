@@ -63,6 +63,19 @@ def fetch_page(session, params, retries=3):
     return None, "retries_exhausted"
 
 
+def save_raw(df, path):
+    """Ghi CSV; nếu file đang bị khoá (Windows: đang mở trong Excel) thì lưu sang file tạm, KHÔNG làm mất dữ liệu."""
+    try:
+        df.to_csv(path, index=False, encoding="utf-8")
+        return path
+    except PermissionError:
+        backup = path.with_name(f"comments_raw_UNSAVED_{datetime.now().strftime('%Y%m%d_%H%M%S')}.csv")
+        df.to_csv(backup, index=False, encoding="utf-8")
+        print(f"\nKHÔNG ghi được {path} (đang mở trong Excel/VS Code?). Đã lưu tạm vào {backup}.\n"
+              "Đóng file đang mở, rồi gộp/đổi tên file tạm thành comments_raw.csv. ĐỪNG chạy lại thu thập.")
+        return backup
+
+
 def parse_items(items, video_id, fetched_at):
     rows = []
     for it in items:
@@ -140,8 +153,8 @@ def main():
             print(f"{vid}: +{len(fresh)} bình luận mới, {n_req} request, {units} quota, trạng thái={status}")
 
     out = pd.concat([existing, pd.DataFrame(new_rows, columns=COLUMNS)], ignore_index=True)
-    out.to_csv(RAW, index=False, encoding="utf-8")
-    print(f"\nTổng bình luận trong {RAW}: {len(out)} | quota dùng lần chạy này: {total_units}")
+    saved = save_raw(out, RAW)
+    print(f"\nTổng bình luận trong {saved}: {len(out)} | quota dùng lần chạy này: {total_units}")
 
 
 if __name__ == "__main__":

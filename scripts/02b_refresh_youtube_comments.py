@@ -53,7 +53,10 @@ def main():
     keep = df[df["comment_id"].isin(alive)].copy()
     keep["text"] = keep["comment_id"].map(alive)
     keep["fetched_at"] = now
-    keep.to_csv(RAW, index=False, encoding="utf-8")
+    try:
+        keep.to_csv(RAW, index=False, encoding="utf-8")
+    except PermissionError:
+        sys.exit(f"Không ghi được {RAW} (đang mở trong Excel/VS Code?). Đóng file rồi chạy lại; chưa có gì bị thay đổi.")
     if len(gone):
         REMOVED.parent.mkdir(exist_ok=True)
         pd.DataFrame({"uid": gone["comment_id"].map(uid_of), "removed_at": now}).to_csv(

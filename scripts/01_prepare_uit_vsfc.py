@@ -21,22 +21,53 @@ LABELS = {0: "neg", 1: "neu", 2: "pos"}
 SPLITS = ["train", "dev", "test"]
 
 
+ALIASES = {"train": ["train"], "dev": ["dev", "val", "valid", "validation"], "test": ["test"]}
+
+
+def read_lines(path: Path) -> list:
+    """Mỗi dòng 1 mẫu. Chịu được BOM và CRLF; bỏ dòng trống cuối file."""
+    text = path.read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+    lines = text.split("\n")
+    if lines and lines[-1] == "":
+        lines.pop()
+    return lines
+
+
+def show_tree():
+    items = sorted(str(p.relative_to(RAW)) for p in RAW.rglob("*"))[:40]
+    return "\n  ".join(items) if items else "(thư mục trống)"
+
+
+def find_split(split: str):
+    names = ALIASES[split]
+    for d in sorted(p for p in RAW.rglob("*") if p.is_dir()):
+        if d.name.lower() in names and (d / "sents.txt").exists() and (d / "sentiments.txt").exists():
+            return "txt", d
+    for f in sorted(RAW.rglob("*.csv")):
+        if f.stem.lower() in names:
+            return "csv", f
+    return None, None
+
+
 def load_split(split: str) -> pd.DataFrame:
-    d = RAW / split
-    if (d / "sents.txt").exists() and (d / "sentiments.txt").exists():
-        sents = (d / "sents.txt").read_text(encoding="utf-8").splitlines()
-        sents_lab = (d / "sentiments.txt").read_text(encoding="utf-8").splitlines()
-        if len(sents) != len(sents_lab):
-            sys.exit(f"[{split}] sents.txt ({len(sents)} dòng) khác sentiments.txt ({len(sents_lab)} dòng)")
-        df = pd.DataFrame({"text": sents, "sentiment": [int(x) for x in sents_lab]})
-    elif (RAW / f"{split}.csv").exists():
-        df = pd.read_csv(RAW / f"{split}.csv")
+    kind, loc = find_split(split)
+    if kind == "txt":
+        sents = read_lines(loc / "sents.txt")
+        labs = read_lines(loc / "sentiments.txt")
+        if len(sents) != len(labs):
+            sys.exit(f"[{split}] sents.txt có {len(sents)} dòng nhưng sentiments.txt có {len(labs)} dòng "
+                     f"(thư mục {loc}). File có thể bị hỏng khi giải nén/chỉnh sửa; tải lại.")
+        df = pd.DataFrame({"text": sents, "sentiment": [int(x) for x in labs]})
+    elif kind == "csv":
+        df = pd.read_csv(loc, encoding="utf-8-sig")
         text_col = "sentence" if "sentence" in df.columns else "text"
+        if text_col not in df.columns or "sentiment" not in df.columns:
+            sys.exit(f"[{split}] {loc} cần cột 'sentence' (hoặc 'text') và 'sentiment'; hiện có: {list(df.columns)}")
         df = df.rename(columns={text_col: "text"})[["text", "sentiment"]]
     else:
-        sys.exit(
-            f"Không thấy dữ liệu cho split '{split}' trong {RAW}/. Xem hướng dẫn ở đầu file script này."
-        )
+        sys.exit(f"Không tìm thấy dữ liệu cho split '{split}' (tên chấp nhận: {ALIASES[split]}).\n"
+                 f"Nội dung hiện có trong {RAW}/:\n  {show_tree()}\n"
+                 "Cần: thư mục train/dev/test mỗi thư mục có sents.txt + sentiments.txt, hoặc train.csv/dev.csv/test.csv.")
     df["text"] = df["text"].astype(str).str.strip()
     if not df["sentiment"].isin(LABELS).all():
         sys.exit(f"[{split}] có mã nhãn ngoài {{0,1,2}}: {sorted(df['sentiment'].unique())}")

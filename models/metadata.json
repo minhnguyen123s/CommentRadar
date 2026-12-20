@@ -1,0 +1,36 @@
+{
+ "config_id": "underthesea-tc-word",
+ "tokenizer": "underthesea",
+ "teencode": "on",
+ "char_ngrams": false,
+ "models": {
+  "naive_bayes": {
+   "params": {
+    "alpha": 0.1
+   },
+   "f1_macro_youtube_seed0": 0.296706693835007
+  },
+  "linear_svm": {
+   "params": {
+    "C": 0.1,
+    "cw": "balanced"
+   },
+   "f1_macro_youtube_seed0": 0.3115152245137967
+  },
+  "logreg": {
+   "params": {
+    "C": 10.0,
+    "cw": "balanced"
+   },
+   "f1_macro_youtube_seed0": 0.3823715116955142
+  },
+  "random_forest": {
+   "params": {
+    "trees": 300,
+    "leaf": 2,
+    "cw": "balanced_subsample"
+   },
+   "f1_macro_youtube_seed0": 0.3858002152454212
+  }
+ }
+}

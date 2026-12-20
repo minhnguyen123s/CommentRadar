@@ -1,0 +1,1561 @@
+{
+ "version": 1,
+ "channel": {
+  "id": "UCEeXA5Tu7n9X5_zkOgGsyww",
+  "title": "Vật Vờ Studio",
+  "handle": "@realvatvostudio"
+ },
+ "fetched_at": "2026-12-15T16:47:26Z",
+ "videos": [
+  {
+   "id": "-RU4NomHJ_k",
+   "title": "Kiểm Chứng Siri AI Tiếng Việt trên Mac: Ngon hơn AI của Windows?"
+  },
+  {
+   "id": "-nlGHe9wDOs",
+   "title": "Kiểm chứng 40 bài test với Siri AI Tiếng Việt trên iOS 27.3: Thông minh thật không vậy?"
+  },
+  {
+   "id": "sXmvidVjJKQ",
+   "title": "Tất cả về iOS 27.3 Chính Thức: Siri AI Tiếng Việt, iPhone Duo có Face Unlock, App Sức Khoẻ mới,..."
+  },
+  {
+   "id": "bXZdmyB2wfw",
+   "title": "5 thay đổi của iPhone Duo khi lên iOS 27.3 #shorts"
+  },
+  {
+   "id": "3ptRsIeoLPU",
+   "title": "Tất cả về iOS 27.3 chính thức: Siri AI đã có tiếng Việt #shorts"
+  },
+  {
+   "id": "twenorUC91g",
+   "title": "Đánh giá HUAWEI WATCH D3: Smartwatch đo huyết áp túi khí đã gọn đẹp hơn nhiều!"
+  },
+  {
+   "id": "3p5Wvn5l8t0",
+   "title": "Đánh giá vivo x500 chính hãng: Nhỏ gọn, lấy gì đấu các hãng khác?"
+  },
+  {
+   "id": "-b_EcvbPs4w",
+   "title": "Đánh giá ASUS ProArt P16 với RTX Spark: Laptop 200 triệu với canh bạc Windows ARM của NVIDIA"
+  },
+  {
+   "id": "sqQYZgxwq9k",
+   "title": "15 điện thoại bán chạy nhất 2026 trên Shopee: Nhiều người Việt chê nhưng sốc với số bán"
+  },
+  {
+   "id": "UZmIs-fQxF0",
+   "title": "Mở hộp Black Shark Pad Gaming sale 9 triệu Shopee: Snapdragon 8s Gen 3, màn 2K 144Hz"
+  }
+ ],
+ "models": [
+  "visobert_offtheshelf",
+  "lexicon_builtin",
+  "logreg",
+  "linear_svm",
+  "naive_bayes",
+  "random_forest"
+ ],
+ "comments": [
+  {
+   "uid": "981f8917b80e",
+   "video_id": "-RU4NomHJ_k",
+   "text": "Edit video nay ok phết 🎉🎉🎉",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "pos",
+    "linear_svm": "pos",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "3b5c220ab754",
+   "video_id": "-RU4NomHJ_k",
+   "text": "sắp tới kênh test thử skydive xem",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "5057a9f34928",
+   "video_id": "-RU4NomHJ_k",
+   "text": "macos càng ngày càng đẹp",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "pos",
+    "linear_svm": "pos",
+    "naive_bayes": "pos",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "6d26c41c10b8",
+   "video_id": "-RU4NomHJ_k",
+   "text": "Hi vọng bạn sẽ làm siri AI trên apple watch 💚",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "fc50d70ded09",
+   "video_id": "-RU4NomHJ_k",
+   "text": "Vật Vờ đổi mới cách lm vid quá =))))",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "pos",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "e3e217658d2f",
+   "video_id": "-RU4NomHJ_k",
+   "text": "Phải đổi ngôn ngữ mặc định MacOS sang tiếng Việt mới dùng được SiriAi tiếng Việt thì thôi giữ SiriAi tiếng Anh hỏi tiếng Việt nó vẫn trả lời được ngon lành",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "72b5f8376a8e",
+   "video_id": "-nlGHe9wDOs",
+   "text": "SIRI KHÔNG NGÁO ĐÂU,CHỈ LÀ NÓ KHÔNG TỰ ĐIỀU CHỈNH ÂM LƯỢNG TOLÊ ĐƯỢC",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "7c72f240d9e0",
+   "video_id": "-nlGHe9wDOs",
+   "text": "cái thao tác tô để xoá vật thể vẫn rất ngu nha tôi rồi đôi khi vẫn ko nhận diện đc vật thể và cứ tô lại còn sam nó khoan cái là tự nhận dạng ngon",
+   "published_date": "2026-12-15",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neg",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "cbe2f1ccf1b5",
+   "video_id": "-nlGHe9wDOs",
+   "text": "Sử dụng seri beta vẫn còn tình trạng Bạn có một tin nhắn mà tôi không thể đọc được",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "b3b3d18d3a1c",
+   "video_id": "-nlGHe9wDOs",
+   "text": "Hao pin vãi đạn ra 😂😂😂",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neu",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "1c12c3afceba",
+   "video_id": "-nlGHe9wDOs",
+   "text": "Xách sách vở sang hỏi google nhưng khi được update lại muốn đem so sánh với aldroid",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "7a5560bd2455",
+   "video_id": "-nlGHe9wDOs",
+   "text": "Tôi xài điện thoại chỉ cần mxh mượt mà là được ai giống tôi like ik 😅😅",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "69bffc6d30e0",
+   "video_id": "-nlGHe9wDOs",
+   "text": "thêm video so sánh với gemini đi thôi :v",
+   "published_date": "2026-12-15",
+   "likes": 3,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "6e67c0b20713",
+   "video_id": "-nlGHe9wDOs",
+   "text": "Vụ gửi ảnh trên Zalo bị sai vì app Zalo chưa hỗ trợ gửi ảnh qua Siri đó bạn. Bạn thử lại với các app đã hỗ trợ sẽ được ví dụ iMessage nhé.",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "neg",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "0e77ccc34a1e",
+   "video_id": "-nlGHe9wDOs",
+   "text": "SIRI AI này phải hơn 1 năm nữa và phải đầu tư nhiều. Nhìn vẫn lỏ lắm",
+   "published_date": "2026-12-15",
+   "likes": 4,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "7745f8632ff2",
+   "video_id": "-nlGHe9wDOs",
+   "text": "thực sự những cái này android đã làm được từ vài năm trước",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neu",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "7e092d10b623",
+   "video_id": "-nlGHe9wDOs",
+   "text": "Trước đây, người ta nói Siri cũ tù túng do giới hạn xử lý trên máy và IQ âm vô cực của nó, nhưng khi lên Siri AI mới thì Apple tuy đã giải quyết phần lớn hạn chế cũ nhưng lại cho người dùng thêm sự tù túng mới, lần này là tù túng ở túi tiền của người dùng. Token sử dụng Siri AI mới mỗi ngày thực sự quá ít, chỉ cần một vài lệnh phức tạp là chạm giới hạn ngay. \n\nTrước đây Apple luôn ưu tiên trải nghiệm người dùng lên hàng đầu và phần lớn người dùng trung thành với Apple đều cũng vì trải nghiệm này, nhưng khi lên bản 27.3 thì thật sự quá khó chịu, không thoải mái với con Siri AI này vì chạm giới hạn quá nhanh.\nĐồng ý là những yêu cầu phức tạp sẽ cần xử lý lên máy chủ nhưng với giới hạn ít ỏi này thì thật sự quá keo kiệt với người dùng.\n\nVới tình hình này thì cho dù sau này Siri AI có thông minh hơn và tích hợp được vào trong nhiều ứng dụng nội địa hơn thì anh em cũng đừng mong chờ nhiều vì chỉ cần một số lần gọi là chạm giới hạn ngay. Chung quy Apple chỉ quan tâm tới lợi nhuận trước mắt chứ không muốn chấp nhận lỗ ở mảng AI để phục vụ người dùng.",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "78bd4a47b572",
+   "video_id": "-nlGHe9wDOs",
+   "text": "Test tới 40 bài như này mới thấy Siri tiếng Việt đã tiến bộ rõ, nhất là khả năng chạm vào nhiều ứng dụng. Chỉ còn mấy đoạn gửi vẫn phải bấm tay và nhận diện số tài khoản chưa chuẩn nên chưa thật sự rảnh tay. Mong bản sau cải thiện thêm ngữ cảnh, lúc đó dùng hằng ngày sẽ tiện hơn nhiều.",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "79d8981537a8",
+   "video_id": "-nlGHe9wDOs",
+   "text": "Tính ra con Siri nó truy cập được hết ứng dụng, chứ Gehihi không thể nào truy cập được zalo...",
+   "published_date": "2026-12-15",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "2f947360c168",
+   "video_id": "-nlGHe9wDOs",
+   "text": "Vãi nồi quả AI lỏ của Apple. AI còn phải đụng tay thì nói gì nữa :)))",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "2deae3adca45",
+   "video_id": "-nlGHe9wDOs",
+   "text": "mấy thao tác gửi vẫn phải bấm tay à ad",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "ad684fe04af6",
+   "video_id": "-nlGHe9wDOs",
+   "text": "Vẫn tệ. Chả ai dùng siri 😂",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "0219603eb1a6",
+   "video_id": "-nlGHe9wDOs",
+   "text": "Đoạn gửi 5 bức ảnh hài VAi",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "63ee2e9c575f",
+   "video_id": "-nlGHe9wDOs",
+   "text": "19:54, chỗ này nó đang nhận dạng stk là số điện thoại gắn nhãn là ngân hàng\ncó 1 bài test khá hay là mở ảnh rồi bảo nó sửa ảnh mà ko thấy bạn test.",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "212f532a4737",
+   "video_id": "sXmvidVjJKQ",
+   "text": "Dữ liệu hệ thống 108GB. Ôi trời",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "pos",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "d604825e4c20",
+   "video_id": "sXmvidVjJKQ",
+   "text": "Gemini đã thua rồi,  không thể đọc màn hình tiện như Siri AI được.  Công nhận Siri AI tiện hơn khi hỏi những thứ bất kỳ trên màn hình.",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "5eb59acc502e",
+   "video_id": "sXmvidVjJKQ",
+   "text": "Tôi sẽ từ bỏ iPhone từ bây giờ",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neg",
+    "logreg": "neu",
+    "linear_svm": "neu",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "5a33fbd8ebe9",
+   "video_id": "sXmvidVjJKQ",
+   "text": "Tại sao của mình nó cứ update mãi không dùng được siri nhỉ",
+   "published_date": "2026-12-15",
+   "likes": 2,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "15cfd2c09d04",
+   "video_id": "sXmvidVjJKQ",
+   "text": "Animation thông báo nó khác khác phải k anh em",
+   "published_date": "2026-12-15",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "0da8a7787ef2",
+   "video_id": "sXmvidVjJKQ",
+   "text": "gemini 2.8 hả =))))",
+   "published_date": "2026-12-15",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neu",
+    "linear_svm": "neu",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "cb8b3078a4bd",
+   "video_id": "sXmvidVjJKQ",
+   "text": "app sức khỏe mới này có đồng bộ được với đồng hồ huawei không nhỉ",
+   "published_date": "2026-12-15",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "438a994a5dc8",
+   "video_id": "sXmvidVjJKQ",
+   "text": "Còn quá xa để bắt kịp Claude Duet. Nhưng không sao,  bán phần cứng mà.",
+   "published_date": "2026-12-15",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "177622cac8ed",
+   "video_id": "sXmvidVjJKQ",
+   "text": "Móa n. Hay nhất là tính năng tự đọc được màn hình. Trên samsung còn phải bấm mấy thao tác. Phiền zl. 😢😢 apple làm đỉnk",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "39323bbdf5a7",
+   "video_id": "sXmvidVjJKQ",
+   "text": "sao mac os của em cũng lên 27.3 để ngôn ngữ siri tiếng việt thì lại về siri thường",
+   "published_date": "2026-12-15",
+   "likes": 2,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "b06d93b5df58",
+   "video_id": "sXmvidVjJKQ",
+   "text": "Phần Siri AI tiếng Việt làm việc được với Zalo, Grab và app ngân hàng nghe rất thực tế. Cho mình hỏi giới hạn dùng mỗi ngày theo gói iCloud có ảnh hưởng nhiều đến nhu cầu phổ thông không, hay máy cũ nên chờ thêm vài bản vá cho ổn định ạ? Cảm ơn Vật Vờ đã tổng hợp dễ hiểu!",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "6ebd9b611891",
+   "video_id": "sXmvidVjJKQ",
+   "text": "Cái quan trọng app nó có nhả API không =))) Đọc xong các ông thu thập thông tin màn hình cũng mệt lắm",
+   "published_date": "2026-12-15",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neg",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "77c5f1929603",
+   "video_id": "sXmvidVjJKQ",
+   "text": "Mới nâng. Dùng vẫn ngu ngu. Vẫn lỗi tè le siri AI",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neg",
+    "logreg": "neu",
+    "linear_svm": "neu",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "329fb2c935fa",
+   "video_id": "sXmvidVjJKQ",
+   "text": "Đúng là apple vắt kiệt người dùng ;))",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neu",
+    "linear_svm": "neu",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "54aba154c3c5",
+   "video_id": "sXmvidVjJKQ",
+   "text": "j",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "2fb029adb69c",
+   "video_id": "sXmvidVjJKQ",
+   "text": "mới có tin SS sẽ tính tiền cho bộ AI của S27 :)))) tư bản ko chừa 1 ai :)))",
+   "published_date": "2026-12-15",
+   "likes": 4,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "446fa2e3b7dd",
+   "video_id": "sXmvidVjJKQ",
+   "text": "Laban còn lệch k , k thấy sửa lỗi toàn siri",
+   "published_date": "2026-12-15",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "4ce3383725b1",
+   "video_id": "sXmvidVjJKQ",
+   "text": "Ồ mình tưởng dùng miễn phí lại phải trả cước thế thì",
+   "published_date": "2026-12-15",
+   "likes": 2,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "4210a1df419e",
+   "video_id": "sXmvidVjJKQ",
+   "text": "17prm lên 27.3 bị rè loa trên 😢",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "f573398e1d79",
+   "video_id": "sXmvidVjJKQ",
+   "text": "iphone hút máu ghê thật, chán nhất là cái email icloud 5GB, mà mua bao nhiêu máy cũng chỉ có 5GB đấy thôi mới thấy bực bội. Sau 10 năm dùng iphone cuối cùng quyết dịnh DÙng Samsung là chân ái.",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neg",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "10843770f564",
+   "video_id": "bXZdmyB2wfw",
+   "text": "Màn hình lệch còn lâu mới hết khó chịu",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neg",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "5bc2694be6bf",
+   "video_id": "bXZdmyB2wfw",
+   "text": "Còn lâu mới hết khó chịu",
+   "published_date": "2026-12-15",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neg",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "4d9c426cf8b9",
+   "video_id": "3ptRsIeoLPU",
+   "text": "Ip 14 lên có gì mới k",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "8a222906e2f7",
+   "video_id": "3ptRsIeoLPU",
+   "text": "Cái mình quan tâm là thời lượng pin",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "neu",
+    "logreg": "neu",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "3783e3c5c4fa",
+   "video_id": "3ptRsIeoLPU",
+   "text": "đáng giá gì đâu phải mình nó đâu ,nó sống chung voi chatgpt nếu muốn xài pro thì phải trả tiền ra để mua .tưởng bao nhiêu năm mong chờ thì bây gio hoi thất vọng",
+   "published_date": "2026-12-15",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neg",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "124fc63354f4",
+   "video_id": "3ptRsIeoLPU",
+   "text": "Thì gemini sao nó v mà có gì lạ đâu",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "d1d8e179c2cf",
+   "video_id": "3ptRsIeoLPU",
+   "text": "Hi vọng có 1 bản ios thật đơn giản, thật nhẹ và thật ổn định. Loại bỏ hết mấy cái hiệu ứng kính lỏng gì gì đó. Vừa xấu vừa nặng. Dăm ba cái siri AI gì gì đó đâu phải thứ ng dùng cần thiết lắm.",
+   "published_date": "2026-12-14",
+   "likes": 2,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neg",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "514e70afec36",
+   "video_id": "3ptRsIeoLPU",
+   "text": "Iphone 16 pro max, mình vừa lên 27.3 mà sao vẫn là siri cũ nhỉ",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "fa1e3ab4f92e",
+   "video_id": "3ptRsIeoLPU",
+   "text": "Nên lên nhe mấy ný 11 thường của tui lên trải nghiệm được hơn tiếng rồi thấy mượt hơn không có nóng lag như bản 27.2.1 lâu dài thì chưa biết nhưng hiện tại hơn 1 tiếng trải nghiệm thấy mượt và mát máy ❤",
+   "published_date": "2026-12-14",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "c40b1996c36c",
+   "video_id": "3ptRsIeoLPU",
+   "text": "17.05gb luôn",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "pos",
+    "linear_svm": "pos",
+    "naive_bayes": "pos",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "d6d8df4a6882",
+   "video_id": "3ptRsIeoLPU",
+   "text": "Bản 27.2.1 mình chưa lên thì có thể lên luôn 27.3 k mọi người nhỉ",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "e2bd4b53114c",
+   "video_id": "3ptRsIeoLPU",
+   "text": "Sao nó chưa có trên máy tôi trời 🫤",
+   "published_date": "2026-12-14",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "116aef0cdc26",
+   "video_id": "twenorUC91g",
+   "text": "👍",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "pos",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "a707997007e0",
+   "video_id": "twenorUC91g",
+   "text": "Đỉnh . Huawei vô đối",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neu",
+    "linear_svm": "neu",
+    "naive_bayes": "pos",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "7ab4eae66611",
+   "video_id": "twenorUC91g",
+   "text": "'làm màu' nói thế thôi, nhìn cái đồng hồ tự dưng chán đeo ngang :)))",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "c49fc4184725",
+   "video_id": "twenorUC91g",
+   "text": "cùi bắp, giá thì trên trời, ss ngon hơn, ss vô đối, mụ vô đối",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "8cc566d4c939",
+   "video_id": "twenorUC91g",
+   "text": "độ bền và phụ tùng thay thế cái bóng khí đó có dễ thay k",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "478593737559",
+   "video_id": "twenorUC91g",
+   "text": "h",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "ce2969b17d6a",
+   "video_id": "3p5Wvn5l8t0",
+   "text": "đắt hơn iphone 17 thì khó :))",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "67846162bcc7",
+   "video_id": "3p5Wvn5l8t0",
+   "text": "2",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "neu",
+    "logreg": "neu",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "2ace207dcd38",
+   "video_id": "3p5Wvn5l8t0",
+   "text": "Con x500 pro cũng k ai quan tâm 😂",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "b79cd04eb07f",
+   "video_id": "3p5Wvn5l8t0",
+   "text": "hàng tàu kém chất lượng mua rồi cũng vứt thôi ae",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "bb48ba13868c",
+   "video_id": "3p5Wvn5l8t0",
+   "text": "Ngoại hình k bằng oppo x10 rồi",
+   "published_date": "2026-12-14",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "ffe344b03afd",
+   "video_id": "3p5Wvn5l8t0",
+   "text": "tôi tự hỏi ai mà bỏ ra hơn 30 củ mua 1 con điện thoại mà lại ko quan tâm đến ngoại hình nhỉ :)",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "cf2f0bae3e10",
+   "video_id": "3p5Wvn5l8t0",
+   "text": "Mình rất thích em này, mỗi tội giá cao quá",
+   "published_date": "2026-12-14",
+   "likes": 2,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "pos",
+    "logreg": "pos",
+    "linear_svm": "pos",
+    "naive_bayes": "neg",
+    "random_forest": "pos"
+   }
+  },
+  {
+   "uid": "0dea2d96dc12",
+   "video_id": "3p5Wvn5l8t0",
+   "text": "giống con x90 pro :))",
+   "published_date": "2026-12-14",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neu",
+    "linear_svm": "neu",
+    "naive_bayes": "neu",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "1cedaf2195c1",
+   "video_id": "3p5Wvn5l8t0",
+   "text": "Nói nhanh mà 14p :))) chi tiết cỡ nào.",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "pos",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "0257605721af",
+   "video_id": "-b_EcvbPs4w",
+   "text": "Không còn gì để nói quá wow",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "bca3482bd556",
+   "video_id": "-b_EcvbPs4w",
+   "text": "\"Đang dùng Acer Nitro ProPanel, máy ổn định, thêm chính sách bảo hành 3S1 nên khá an tâm khi sử dụng.\n=",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "939668c96caa",
+   "video_id": "-b_EcvbPs4w",
+   "text": "cùi bắp, ss ngon hơn, ss vô đối, mụ vô đối",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "7784675a8fc0",
+   "video_id": "-b_EcvbPs4w",
+   "text": "giọng văn AI quá😂😂😂",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "e71b52ab22ed",
+   "video_id": "-b_EcvbPs4w",
+   "text": "sao âm lượng bé thế nhỉ",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "63bb575f9b81",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Hôm 12/12 bằng 1 cách nào đó chốt được em Poco F8 Pro 12/256 10 khoai làm máy phụ , cứ như này thì lên thuyền vượt qua cơn sóng bão giá linh kiện điện tử trong năm tới rồi",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "8cc075f7f0e8",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Trên shopee shop Apple flagship store bán 18max 3k lượt bán 1 tháng rồi chưa kể shop khác nữa mà kh thấy có ở đây nhể😂",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "13f581ac2707",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Ss giá rẻ k thể chê nổi, mấy kid cứ vào chê xong cuối cùng người ta vẫn mua cả mớ 😂",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "435a2be992e3",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Con honor x9d canh sell giá dưới 7 củ chip ngon trong tầm giá pin trâu có kháng rơi vỡ 2,5m có ip 69k , có màn hình đẹp nhất tầm giá 6-8 củ chính hãng mà chỉ đứng top 10 là sao",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "5b510e956389",
+   "video_id": "sqQYZgxwq9k",
+   "text": "TITLE SAI CHÍNH TẢ RỒI SỐP ƠI",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neg",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "9746f5d03d32",
+   "video_id": "sqQYZgxwq9k",
+   "text": "mấy năm gần đây hiếm có người dám chê Samsung dòng A :)) Cùng phân khúc của nó thì dòng A của SS là dòng có P/P tốt nhất, chỉ có Poco là đuổi kịp đc, chứ REDMI giờ ngáo giá ngang Oppo rồi",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "7668e822f440",
+   "video_id": "sqQYZgxwq9k",
+   "text": "sốc với số nán",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neu",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "585cf4c5657b",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Xiaomi 17t pro vẫn là best choice 16-17m 😂",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "191f5e9e9e81",
+   "video_id": "sqQYZgxwq9k",
+   "text": "sam mất chưng restart là đợi  load vào màn hình khá lâu,",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "1d1cdfc18632",
+   "video_id": "sqQYZgxwq9k",
+   "text": "toàn săn sale xong bán ra cửa hàng chứ ai mà xài. 10 người mua thì 2 người xài là cùng",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "7e5606096347",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Link đâu e ơi",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "8e0d98baeb2b",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Clip rất hữu ích : xem thêm lựa chọn , giá ra xớm trc ngày k.mại cuối 12/12 thì tốt quá ..❤",
+   "published_date": "2026-12-13",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "e82a5c37b05e",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Redmi  note 15 chỉ  xấu camera chính  giữa dọc  như  samsung tôi  cũng mua  rồi  nên mua  Samsung",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neg",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "4c3eef1a23d6",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Toàn máy cùi",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "f62b0733e8a8",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Vừa chốt con s25 ultra xong, áp mã xong còn 19tr2, quá ổn",
+   "published_date": "2026-12-12",
+   "likes": 3,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "75b89e899079",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Nếu nói ngáo giá thì cảm giác xiaomi chễm chệ top đầu , Xiaomi h không còn như xưa nữa , thế nên khi chán androi ai rồi cũng iPhone thôi",
+   "published_date": "2026-12-12",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neg",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "611b742f80ef",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Tầm này s25u đúng món ngon, vừa húp 1 con 19.3 làm máy phụ 😁",
+   "published_date": "2026-12-12",
+   "likes": 3,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "f5c84cd586b6",
+   "video_id": "sqQYZgxwq9k",
+   "text": "nhìn vào đầu top thì suy ra dân số ở vn từ 3x đến 6x vẫn chiếm số đông, chứ bọn trẻ dưới 3x 1 là nó toàn mua đt nội địa, 2 là đú luôn flagship như ip hay s26 luôn nên ko có trong top này rồi",
+   "published_date": "2026-12-12",
+   "likes": 6,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "ca5da755b6c3",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Uầy lâu lắm mới thấy sếp Vinh lên lại kênh này 👏",
+   "published_date": "2026-12-12",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "6be07c450856",
+   "video_id": "sqQYZgxwq9k",
+   "text": "Title sai chính tả kìa",
+   "published_date": "2026-12-12",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neg",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "3c163d30261d",
+   "video_id": "UZmIs-fQxF0",
+   "text": "Vkl gõ cái củ sạc bằng nhựa rồi kêu nó nhựa😂 ô này review chán vl",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "072459be1e51",
+   "video_id": "UZmIs-fQxF0",
+   "text": "Ăn cháo đá bát xiaomi mà ô đòi hyper os à😅 9 củ con này hơi lỏ",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "33f2962755f3",
+   "video_id": "UZmIs-fQxF0",
+   "text": "Tầm 10tr có con nào ngon hơn mà cũng chỉ nhỏ như con này ko mn nhỉ",
+   "published_date": "2026-12-14",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "1b466b1fdce2",
+   "video_id": "UZmIs-fQxF0",
+   "text": "Có update android kg nhỉ",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  }
+ ]
+}

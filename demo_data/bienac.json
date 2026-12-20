@@ -1,0 +1,469 @@
+{
+ "version": 1,
+ "channel": {
+  "id": "UC0hZ7U8pJy_tLLkBxXdcGJw",
+  "title": "Bienac",
+  "handle": "@bienac"
+ },
+ "fetched_at": "2026-12-15T16:47:12Z",
+ "videos": [
+  {
+   "id": "mYdeo-8OiMw",
+   "title": "Sự Thật Về Muối"
+  },
+  {
+   "id": "PV_3XLwkdHs",
+   "title": "TRÁI ĐẤT BAO NHIÊU TUỔI?"
+  },
+  {
+   "id": "6_U9eg8l4g8",
+   "title": "MÓN QUÀ TỪ THIÊN ĐƯỜNG"
+  },
+  {
+   "id": "crRYfQBxMfI",
+   "title": "HÍT CHÌ TRƯỚC MẶT PHÓNG VIÊN"
+  },
+  {
+   "id": "tT7djtq_olc",
+   "title": "NGƯỜI LA MÃ NGỘ ĐỘC VÌ ỐNG NƯỚC"
+  },
+  {
+   "id": "bx7b2MCeIOA",
+   "title": "CHÌ CHỐNG KÍCH NỔ NHƯ THẾ NÀO?"
+  },
+  {
+   "id": "nqWYLy4Q1Eo",
+   "title": "XĂNG THỰC CHẤT LÀ GÌ?"
+  }
+ ],
+ "models": [
+  "visobert_offtheshelf",
+  "lexicon_builtin",
+  "logreg",
+  "linear_svm",
+  "naive_bayes",
+  "random_forest"
+ ],
+ "comments": [
+  {
+   "uid": "793bd5bb22fd",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Nếu thấy video có ích, bạn có thể ủng hộ mình qua https://bienac.com/support \n➤ ┌ BIDV 4506 285 887 • Duong Van Bien\n➤ └ Chuyển khoản https://bienac.com/support\n➤ MoMo https://me.momo.vn/bienac\n➤ PayPal https://paypal.me/bienac\n➤ Hội viên https://youtube.com/@Bienac/join\n➤ Patreon https://patreon.com/bienac/join\nSự ủng hộ của bạn giúp kênh tiếp tục ra video. Cảm ơn bạn rất nhiều!🩵🩵🩵\n•\nMình đang cần kinh phí duy trì hoạt động của kênh, nên rất mong tìm được nhà tài trợ. 🩵\nBạn có gì cần quảng bá thì hãy liên hệ mình nhé! 🤝\n•\n👉Tham gia\nThành viên https://www.youtube.com/@Bienac/join\nTrang https://www.facebook.com/bienacc\nNhóm https://www.facebook.com/groups/bienacs\nNhóm Messenger https://www.messenger.com/cm/AbZXD_DS27wrFiEt/\nDiscord https://discord.gg/uUDGF92Bxa\n•\n❌ Không tải video về để chia sẻ hoặc đăng lại ở nơi khác dưới mọi hình thức.\n🔴 Nếu muốn chia sẻ đến mọi người thì hãy dẫn link trực tiếp từ kênh.\n Video thuộc bản quyền của Bienac.",
+   "published_date": "2026-12-15",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "6bc928394b6d",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Video này rất mặn mòi",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "pos",
+    "linear_svm": "pos",
+    "naive_bayes": "neg",
+    "random_forest": "pos"
+   }
+  },
+  {
+   "uid": "78de62e6d968",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Vừa định nhắn anh làm luôn về muối thì anh làm rồi",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "fdcb1b4907c5",
+   "video_id": "mYdeo-8OiMw",
+   "text": "kênh anh này kiến thức dễ hiểu dễ học rất đáng trân trọng cố giữ bản chất anh nhé",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "pos",
+    "linear_svm": "pos",
+    "naive_bayes": "pos",
+    "random_forest": "pos"
+   }
+  },
+  {
+   "uid": "73e2f22405e8",
+   "video_id": "mYdeo-8OiMw",
+   "text": "1 tháng 6 video, Tôi đã ở đây🗿",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "68521f8d658a",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Quá năng suất, content nhiều như biển",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "5f91d55144f2",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Ôi nhanh thế :))",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "ebd5a110549c",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Sau đường là muối, sau muối chắc là tiêu :v",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "1b0654fb32fa",
+   "video_id": "mYdeo-8OiMw",
+   "text": "23h à, sớm thế 🤡🤡, bảo sao video hôm nay hơi mặn 🤡🤡🐧🐧🐧",
+   "published_date": "2026-12-15",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neg",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "3cee8eef4205",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Ad  upload giwof quỷ quá 😢",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "1556f4104256",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Tuần trc là đường, tuần này là muối, dự đoán tuần sau sẽ là bột ngọt",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "a44f1a6da78d",
+   "video_id": "mYdeo-8OiMw",
+   "text": "vãi sắp đi ngủ lại có video để nghe r :v",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "ed13a2d4365c",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Hy vọng sau khi làm về tất cả những chất hoá học xong anh Biên có thể làm những video về thiên văn.🍎",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "033b2b64fff1",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Vid tiếp theo sẽ là mì chính hay nước mắm đây",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "a0afc56766ba",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Caffein hoặc vitamin cũng là chủ đề hay ad ạ",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "c1541fa1065a",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Đường muối rồi tiếp theo là ớt tiêu nước mắm 😭✌️",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "3a7db3615bf9",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Ad siêng  vãi",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "pos",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "4e3983c36065",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Anh này phân thân ra để làm video à sao mấy hôm trước mới thấy ra video mà😭",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "16109b1c6fd0",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Nạn nhân tiếp theo bị vắt: Muối 🎉🎉🎉",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neg",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  },
+  {
+   "uid": "d35b67106f92",
+   "video_id": "mYdeo-8OiMw",
+   "text": "Tiếp theo là bột ngọt và dầu ăn",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "2403d2cd59fa",
+   "video_id": "PV_3XLwkdHs",
+   "text": "❤",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "pos",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "aa531147d169",
+   "video_id": "PV_3XLwkdHs",
+   "text": "E k có ý gì nhưng mắt a bị lé hả?",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "f8c480147e50",
+   "video_id": "PV_3XLwkdHs",
+   "text": "Hi a",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "pos",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "7e9f37231cb0",
+   "video_id": "6_U9eg8l4g8",
+   "text": "❤",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "pos",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "d0e94dd82d4e",
+   "video_id": "crRYfQBxMfI",
+   "text": "Hít chì Pb thì liệt. 😉💯👍",
+   "published_date": "2026-12-15",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "pos",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "341148f3762a",
+   "video_id": "tT7djtq_olc",
+   "text": "Plumber plumbing. Chữ b silent nha ad",
+   "published_date": "2026-12-13",
+   "likes": 1,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neu",
+    "linear_svm": "neu",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "cc72a050acf5",
+   "video_id": "bx7b2MCeIOA",
+   "text": "reup lên short hả ad",
+   "published_date": "2026-12-15",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "neu",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neu"
+   }
+  },
+  {
+   "uid": "a30e46eb610f",
+   "video_id": "nqWYLy4Q1Eo",
+   "text": "Ủa này chưa lên video dài phải không nhỉ",
+   "published_date": "2026-12-13",
+   "likes": 0,
+   "pred": {
+    "visobert_offtheshelf": "pos",
+    "lexicon_builtin": "neu",
+    "logreg": "neg",
+    "linear_svm": "neg",
+    "naive_bayes": "neg",
+    "random_forest": "neg"
+   }
+  }
+ ]
+}

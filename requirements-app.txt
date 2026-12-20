@@ -1,0 +1,2 @@
+# Ứng dụng demo (Streamlit). ViSoBERT (tuỳ chọn) cần thêm: pip install -r requirements-visobert.txt
+streamlit>=1.40

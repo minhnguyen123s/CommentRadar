@@ -1,3 +1,0 @@
-# Chỉ cần cho scripts/08_baseline_visobert.py (tải ~ vài trăm MB mô hình lần đầu)
-transformers>=4.40
-torch>=2.2

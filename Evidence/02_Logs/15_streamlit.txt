@@ -1,0 +1,8 @@
+D:\CR_v1.0.0_20261220_151408\clone\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py --server.address=127.0.0.1 --server.port=8501 --server.headless=true
+2026-12-20 15:21:40.665 Uvicorn server started on 127.0.0.1:8501
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8501
+
+Server stopped, return code 1

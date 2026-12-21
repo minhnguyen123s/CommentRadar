@@ -1,0 +1,4 @@
+2026-12-20T15:14:29.291106+07:00 git ls-remote --tags origin refs/tags/v1.0.0 refs/tags/v1.0.0^{}
+ed2d0b4b69f031894f7296e5833b9da856dac7f9	refs/tags/v1.0.0
+
+ExitCode=0

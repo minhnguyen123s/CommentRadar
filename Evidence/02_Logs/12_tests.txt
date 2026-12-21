@@ -1,0 +1,6 @@
+2026-12-20T15:19:06.751952+07:00 D:\CR_v1.0.0_20261220_151408\clone\.venv\Scripts\python.exe tests/test_pipeline.py
+OK test_kappa_textbook_example
+OK test_kappa_trap_accuracy_vs_kappa
+OK test_collect_paginates_and_drops_author_fields
+
+ExitCode=0

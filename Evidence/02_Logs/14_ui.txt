@@ -1,0 +1,20 @@
+2026-12-20T15:21:29.850403+07:00 D:\CR_v1.0.0_20261220_151408\clone\.venv\Scripts\python.exe D:\CommentRadar_GiaiDoan3.py --ui
+2026-12-20 15:21:30.736 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Channels: ['Bienac  (28 bình luận, lấy ngày 15/12/2026)', 'Vật Vờ Studio  (100 bình luận, lấy ngày 15/12/2026)']
+Channel 1 models: ['ViSoBERT có sẵn', 'Từ điển cảm xúc', 'Logistic Regression', 'SVM tuyến tính', 'Naive Bayes', 'Random Forest']
+OK 1 ViSoBERT có sẵn
+OK 1 Từ điển cảm xúc
+OK 1 Logistic Regression
+OK 1 SVM tuyến tính
+OK 1 Naive Bayes
+OK 1 Random Forest
+Channel 2 models: ['ViSoBERT có sẵn', 'Từ điển cảm xúc', 'Logistic Regression', 'SVM tuyến tính', 'Naive Bayes', 'Random Forest']
+OK 2 ViSoBERT có sẵn
+OK 2 Từ điển cảm xúc
+OK 2 Logistic Regression
+OK 2 SVM tuyến tính
+OK 2 Naive Bayes
+OK 2 Random Forest
+PASS: saved predictions only. No live inference.
+
+ExitCode=0

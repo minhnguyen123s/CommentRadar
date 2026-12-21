@@ -1,0 +1,4 @@
+2026-12-20T15:14:08.886619+07:00 git --version
+git version 2.47.1.windows.2
+
+ExitCode=0

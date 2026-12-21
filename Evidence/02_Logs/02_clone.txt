@@ -1,0 +1,21 @@
+2026-12-20T15:14:08.979340+07:00 git clone --branch v1.0.0 --single-branch https://github.com/minhnguyen123s/CommentRadar.git clone
+Cloning into 'clone'...
+Note: switching to 'ed2d0b4b69f031894f7296e5833b9da856dac7f9'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+
+ExitCode=0

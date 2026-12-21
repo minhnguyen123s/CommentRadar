@@ -1,0 +1,4 @@
+2026-12-20T15:14:29.233624+07:00 git rev-parse refs/tags/v1.0.0^{commit}
+ed2d0b4b69f031894f7296e5833b9da856dac7f9
+
+ExitCode=0

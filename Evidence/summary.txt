@@ -1,0 +1,9 @@
+Start 20261220_151408 | https://github.com/minhnguyen123s/CommentRadar.git | v1.0.0
+Clean checkout, tag matches HEAD and origin: ed2d0b4b69f031894f7296e5833b9da856dac7f9
+Install and pip check OK
+3/3 pipeline tests OK
+4 tables and confusion matrices match the tagged reference. 687 YouTube samples.
+Streamlit AppTest OK. Cached channels only. No training or live API test.
+Local server ready http://127.0.0.1:8501
+Screenshots: 9 (review manually)
+End 2026-12-20T15:41:05.735245+07:00
